@@ -1,5 +1,5 @@
 # Olá! Eu sou Magda Pereira 👋
-**Engenheira Eletricista | Tecnologia | Inteligência Artificial | Desenvolvimento Web**
+**Engenheira Eletricista | Gestão da Manutenção | Inteligência Artificial | Tecnologia | Desenvolvimento Web**
 
 Sou Engenheira Eletricista e especialista em Gestão da Manutenção, com experiência em Engenharia Ferroviária, manutenção e planejamento de processos. Minha trajetória profissional e acadêmica é marcada pelo interesse em tecnologia, inovação e desenvolvimento de soluções que conectam Engenharia e transformação digital.
 
