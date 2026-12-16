@@ -44,6 +44,7 @@ Atualmente, sigo ampliando minha atuação em programação, desenvolvimento web
 - [Gerenciamento de um Sistema de Jogadores](https://github.com/magdaasantoss-pereira/Sistema-Gerenciador-de-Gamers)) — *aplicação de Java Script*
 
 **Engenharia, Pesquisa e Inteligência Artificial**
+- [Portfólio técnico de PCM, PCP e Planejamento de Materiais Ferroviários] 
 - [Operação de Microrredes Inteligentes](https://github.com/magdaasantoss-pereira/operacao-microrredes-inteligentes-pso) — *otimização colaborativa via PSO em modo ilhado (TCC — UFMA)*
 - [Manutenção Preditiva de Rodeiros Ferroviários com IA](https://github.com/magdaasantoss-pereira/manutencao-preditiva-rodeiros-ferroviarios-ia) — *consultoria aplicando sensores wayside e IA (MBA — IPOG)*
 - [Modelagem de Baterias com Redes Neurais em Smart Grids](https://github.com/magdaasantoss-pereira/modelagem-baterias-rna-smart-grids) — *estimativa de capacidade e vida útil via RNA PMC (CLAGTEE 2017)*
