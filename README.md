@@ -21,7 +21,7 @@ Atualmente, sigo ampliando minha atuação em programação, desenvolvimento web
 ### 🛠️ Tecnologias e ferramentas
 
 **Desenvolvimento Web**
-- HTML5 | CSS3 | JavaScript
+- HTML5 | CSS3 | JavaScript | TypeScript | React
 - Git | GitHub
 
 **Engenharia e Análise de Dados**
