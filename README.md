@@ -39,7 +39,7 @@ Atualmente, sigo ampliando minha atuação em programação, desenvolvimento web
 ### 🚀 Projetos em destaque
 
 **Desenvolvimento Web — Programa Trilhas**
-- [Meu Portfólio](https://magdaasantoss-pereira.github.io/Desafio1/) — *página de portfólio publicada no GitHub Pages*
+- [Meu Portfólio](https://magdaasantoss-pereira.github.io/portfolio/) — *página de portfólio publicada no GitHub Pages*
 - [Formulário de Inscrição](https://github.com/magdaasantoss-pereira) — *interface responsiva com máscaras e validações em JS*
 - [Gerenciamento de um Sistema de Jogadores](https://github.com/magdaasantoss-pereira/Sistema-Gerenciador-de-Gamers)) — *aplicação de Java Script*
 
@@ -63,7 +63,7 @@ Atualmente, sigo ampliando minha atuação em programação, desenvolvimento web
 ### 📫 Vamos nos conectar?
 - 💼 [LinkedIn](https://www.linkedin.com/in/magda-dos-santos-pereira-004925152/)
 - 💻 [GitHub](https://github.com/magdaasantoss-pereira)
-- 🌐 [Meu Portfólio](https://magdaasantoss-pereira.github.io/Desafio1/)
+- 🌐 [Meu Portfólio](https://magdaasantoss-pereira.github.io/portfolio/)
 
 ---
 
